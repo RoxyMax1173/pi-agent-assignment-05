@@ -190,3 +190,10 @@ flowchart TB
 - 恢复旧会话时，Pi 从会话文件恢复 A 阶段消息，所以只用一次模型请求、不调用工具也能写出完整命令。
 - 新建会话没有历史消息，模型只能说明缺少命令。
 - 会话恢复的关键不是重新执行工具，而是把保存的历史消息重新放进下一次模型请求的上下文。
+
+## 提交信息
+
+- 小组仓库：https://github.com/RoxyOS-i/pi-hunnu-2026
+- 个人报告仓库：https://github.com/RoxyMax1173/pi-agent-assignment-05
+- 课程 Issue：https://github.com/hunnuOpenSourceSoftware2026/assignments/issues/527
+
